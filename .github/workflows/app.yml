@@ -35,7 +35,7 @@ jobs:
           mkdir -p app && cd app
           cp -r ../www www
           echo '{"name":"ultimo-giorno-campione","version":"1.0.0","private":true}' > package.json
-          echo '{"appId":"it.massxxx.ultimogiornocampione","appName":"L'ultimo giorno del campione","webDir":"www","android":{"backgroundColor":"#101018"}}' > capacitor.config.json
+          echo '{"appId":"it.massxxx.ultimogiornocampione","appName":"L’ultimo giorno del campione","webDir":"www","android":{"backgroundColor":"#101018"}}' > capacitor.config.json
           npm install --no-audit --no-fund @capacitor/core@$CAP @capacitor/cli@$CAP @capacitor/android@$CAP @capacitor/app@6
           npx cap add android && npx cap sync android
       - name: Orientamento, icona, versione
